@@ -129,7 +129,7 @@ Key goals:
 ## 💻 Local Setup
 
 ```bash
-git clone https://github.com/codervishwesh/EcoShop.git
+git clone https://github.com/Amnisha0786/EcoShop.git
 cd EcoShop
 pip install -r requirements.txt
 python manage.py migrate
