@@ -101,10 +101,8 @@ Key goals:
 ◦ Product Details – Reviews and sustainability info 
 <img width="940" height="501" alt="image" src="https://github.com/user-attachments/assets/57a727cc-c25c-4d8c-bb44-4f2af97396e8" />
 
-◦ Cart & Checkout – Purchase flow 
-<img width="940" height="502" alt="image" src="https://github.com/user-attachments/assets/d50d38d2-8908-4fa9-a839-a0c6ece935b5" />
+◦ Checkout – Purchase flow 
 <img width="940" height="502" alt="image" src="https://github.com/user-attachments/assets/9b31bf76-cf16-4aaf-af51-76da4479d3b7" />
-
 
 ◦ User Dashboard – Orders and profile  
 <img width="940" height="504" alt="image" src="https://github.com/user-attachments/assets/68f37055-e951-4078-86c3-dde3e573ccc7" />
@@ -114,9 +112,6 @@ Key goals:
 
 ◦ AI Chatbot – Customer support assistant 
 <img width="769" height="1083" alt="image" src="https://github.com/user-attachments/assets/3b66545c-d17a-4092-b68d-5c11092f6239" />
-
-
-*(Screenshots available in project submission folder)*
 
 ---
 
@@ -128,13 +123,6 @@ Key goals:
 ◦ Database: SQLite (Dev), PostgreSQL (Prod)  
 ◦ AI: Claude API  
 ◦ Email: Gmail SMTP  
-
----
-
-## 🔗 Links
-
-GitHub Repository:  
-https://github.com/codervishwesh/EcoShop  
 
 ---
 
